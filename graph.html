@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="graph.css">
+
+    <title> graphic</title>
+</head>
+
+<body>
+    <header>
+        <div class="banner">
+            <div class="user-info">
+                <p><span id="username" style="font-weight: bold;"></span></p>
+                <a href="#">
+                    <button id="logout-btn" class="logout-btn">Home</button>
+                </a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <svg>
+            
+        </svg>
+        <section class="section-border">
+            <div class="audits-container">
+                <canvas id="audits" ></canvas>
+            </div>
+        </section>
+
+        <section class="section-border">
+            <div class="skills-container">
+                <canvas id="skills"></canvas>
+            </div>
+        </section>
+
+        <button id="btn-graph" style="display: none"></button>
+
+    </main>
+
+
+
+    <script src="graph.js"></script>
+</body>
+
+</html>
