@@ -92,17 +92,13 @@ fetch(url, {
       var lastName = data.data.user[0].lastName;
       var campus = data.data.user[0].campus;
       var email = data.data.user[0].email;
-
       var xp = data.data.user[0].transactions_aggregate.aggregate.sum.amount / 1000;
       console.log("XP Amount:", xp);
-      document.getElementById('xp').textContent = Math.round(xp);
-
+      
       var tel = data.data.user[0].attrs.phone;
       var city = data.data.user[0].attrs.city;
       var country = data.data.user[0].attrs.country;
-
       var ratio = data.data.user[0].auditRatio;
-
 
       // Print info
       document.getElementById('lastname').textContent = lastName;
@@ -112,14 +108,10 @@ fetch(url, {
       document.getElementById('tel').textContent = tel;
       document.getElementById('city').textContent = city;
       document.getElementById('country').textContent = country;
+      document.getElementById('xp').textContent = Math.round(xp);
 
       ratio = parseFloat(ratio.toFixed(2));
       document.getElementById('ratio').textContent = ratio;
     }
-
-
-
   })
-
-
   .catch(error => console.error(error));

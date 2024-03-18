@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
     <link rel="stylesheet" href="graph.css">
 
     <title> graphic</title>
@@ -21,24 +22,37 @@
             </div>
         </div>
     </header>
+
+    
     <main>
-        <svg>
-            
-        </svg>
+        
+        
         <section class="section-border">
             <div class="audits-container">
                 <canvas id="audits" ></canvas>
             </div>
         </section>
-
+        
         <section class="section-border">
             <div class="skills-container">
                 <canvas id="skills"></canvas>
             </div>
         </section>
-
+        
         <button id="btn-graph" style="display: none"></button>
-
+        
+        <div class="Svg">
+            <section class="section-border">
+                
+                <div class="bar-graph" id="bar-graph">
+                </div>
+            </section>
+            <section class="section-border">
+                <div class="round-graph">
+                </div>
+            </section>
+        </div>
+       
     </main>
 
 
