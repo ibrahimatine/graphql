@@ -89,3 +89,11 @@ form input[type="submit"]:hover {
   color: #f5483b;
   margin-top: 10px;
 }
+
+/* Responsiveness */
+@media only screen and (max-width: 768px) {
+  .login_wrap {
+    max-width: 90%;
+    margin: 50px auto;
+  }
+}

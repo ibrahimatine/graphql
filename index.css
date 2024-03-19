@@ -59,6 +59,7 @@ header {
     text-align: center;
 }
 
+
 .infos,
 .stats {
     color: #ff6f61;
@@ -81,6 +82,14 @@ header {
 }
 
 .box-content p {
-    margin-right: 10px;
-}
+    margin-bottom: 20px; /* Ajustez la valeur selon l'espace désiré */
+  }
 
+/* Responsiveness */
+@media only screen and (max-width: 768px) {
+    .box1,
+    .box2 {
+        max-width: calc(100% - 40px); /* Ajuster la largeur pour occuper toute la largeur de l'écran */
+        margin: 20px 0;
+    }
+}
